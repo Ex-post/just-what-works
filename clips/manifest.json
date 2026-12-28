@@ -1,0 +1,97 @@
+{
+ "bio-360": {
+  "url": "assets/bio-360.mp4",
+  "type": "opaque",
+  "source": "client animation"
+ },
+ "bio-table": {
+  "url": "assets/bio-table.mp4",
+  "type": "opaque",
+  "source": "3D render of the client jar model"
+ },
+ "bio-turn": {
+  "url": "assets/bio-turn.seq",
+  "type": "frames",
+  "source": "3D render of the client jar model"
+ },
+ "liver-360": {
+  "url": "assets/liver-360.mp4",
+  "type": "opaque",
+  "source": "client animation"
+ },
+ "liver-table": {
+  "url": "assets/liver-table.mp4",
+  "type": "opaque",
+  "source": "3D render of the client jar model"
+ },
+ "liver-turn": {
+  "url": "assets/liver-turn.seq",
+  "type": "frames",
+  "source": "3D render of the client jar model"
+ },
+ "mag-360": {
+  "url": "assets/mag-360.mp4",
+  "type": "opaque",
+  "source": "client animation"
+ },
+ "mag-table": {
+  "url": "assets/mag-table.mp4",
+  "type": "opaque",
+  "source": "3D render of the client jar model"
+ },
+ "mag-turn": {
+  "url": "assets/mag-turn.seq",
+  "type": "frames",
+  "source": "3D render of the client jar model"
+ },
+ "sleep-360": {
+  "url": "assets/sleep-360.mp4",
+  "type": "opaque",
+  "source": "client animation"
+ },
+ "sleep-table": {
+  "url": "assets/sleep-table.mp4",
+  "type": "opaque",
+  "source": "3D render of the client jar model"
+ },
+ "sleep-turn": {
+  "url": "assets/sleep-turn.seq",
+  "type": "frames",
+  "source": "3D render of the client jar model"
+ },
+ "zero-360": {
+  "url": "assets/zero-360.mp4",
+  "type": "opaque",
+  "source": "client animation"
+ },
+ "zero-table": {
+  "url": "assets/zero-table.mp4",
+  "type": "opaque",
+  "source": "3D render of the client jar model"
+ },
+ "zero-turn": {
+  "url": "assets/zero-turn.seq",
+  "type": "frames",
+  "source": "3D render of the client jar model"
+ },
+ "l-fruit": {
+  "url": "assets/l-fruit.mp4",
+  "type": "opaque",
+  "source": "Mixkit Stock Video Free License, supplied by the client"
+ },
+ "l-laptop": {
+  "url": "assets/l-laptop.mp4",
+  "type": "opaque",
+  "source": "Mixkit Stock Video Free License, supplied by the client"
+ },
+ "l-run": {
+  "url": "assets/l-run.mp4",
+  "type": "opaque",
+  "source": "Mixkit Stock Video Free License, supplied by the client"
+ },
+ "l-sunset": {
+  "url": "assets/l-sunset.mp4",
+  "type": "opaque",
+  "source": "Mixkit Stock Video Free License, supplied by the client"
+ }
+}
